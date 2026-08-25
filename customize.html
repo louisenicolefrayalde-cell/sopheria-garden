@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sopheria Garden - Customize Your Bouquet</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="vintage-2.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+<!-- Header / Navigation -->
+<header class="site-header">
+    <a href="index.html"><img src="logo.png" alt="Sopheria Garden" class="brand-link"/></a>
+    
+    <nav class="main-nav">
+        <a href="aboutus.html">About Us</a>
+        <a href="collections.html">Collections</a>
+        <a href="bestselling.html">BestSelling</a>
+        <a href="customize.html" class="active">Customize</a>
+        <a href="careguide.html">Care Guide</a>
+    </nav>
+
+    <!-- Right Navigation Actions -->
+    <div class="header-actions">
+        <div class="meta-row">
+            <a href="tel:+6304251792" class="meta-link">+(630) 425-1792</a>
+            <a href="login.html" class="meta-link">Log in</a>
+            <a href="cart.html" class="meta-link">Cart</a>
+        </div>
+        
+        <div class="search-row">
+            <span class="hurry-label">IN A HURRY? <span class="gold-text">QUICK SHOP</span></span>
+                
+            <form action="search.html" method="get" class="search-form">
+                <input type="text" name="search" placeholder="Search" class="search-input" id="Search">
+                <input type="submit" value="🔍" class="search-btn"> 
+            </form>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-quote-1">
+    <div class="hero-overlay">
+        <blockquote class="hero-text">
+            "There is a silent wisdom in the growing of a vine, a steady promise that hope takes strength, peace takes practice, and joy is most beautiful in pure light."
+            <cite>— Timeless Reflection</cite>
+        </blockquote>
+    </div>
+</section>
+
+<!-- Customizer Area -->
+<div class="margin-default-home">
+  <div class="container">
+
+    <!-- 2 Main Section Tabs -->
+    <nav class="step-nav">
+      <div class="step-links">
+        <a href="#build-section" class="step-link active" onclick="switchMainTab(event, 'build-section')">A. Build Bouquet</a>
+        <a href="#review-section" class="step-link" onclick="switchMainTab(event, 'review-section')">B. Review &amp; Order</a>
+      </div>
+      <div class="step-line-bar"></div>
+    </nav>
+
+    <!-- TAB 1: STEPS 1 THROUGH 5 -->
+    <div class="main-tab-content active" id="build-section">
+
+      <!-- STEP 1: SIZE -->
+      <div class="tab-pane" id="pane-1">
+        <header class="header-section">
+          <h1 class="main-title">Step 1: Choose Bouquet Size</h1>
+          <span class="subtitle">Select 1 Option</span>
+        </header>
+
+        <div class="option-grid">
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="petite.png" alt="Petite Arrangement"></div>
+            <h3 class="item-title">Petite</h3>
+            <span class="item-price">8-10 Stems • $35</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="standard.png" alt="Signature Arrangement"></div>
+            <h3 class="item-title">Signature</h3>
+            <span class="item-price">16-18 Stems • $65</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="grand.png" alt="Grand Luxe Arrangement"></div>
+            <h3 class="item-title">Grand Luxe</h3>
+            <span class="item-price">24-30 Stems • $110</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2: FLOWERS -->
+      <div class="tab-pane" id="pane-2">
+        <header class="header-section">
+          <h1 class="main-title">Step 2: Select Main Flowers</h1>
+          <span class="subtitle">Multi-Select</span>
+        </header>
+
+        <div class="option-grid">
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="garden-rose.png" alt="Garden Roses"></div>
+            <h3 class="item-title">Garden Roses</h3>
+            <span class="item-price">+ $4 / stem</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="peony.png" alt="Peonies"></div>
+            <h3 class="item-title">Peonies</h3>
+            <span class="item-price">+ $6 / stem</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="ranunculus.png" alt="Ranunculus"></div>
+            <h3 class="item-title">Ranunculus</h3>
+            <span class="item-price">+ $3 / stem</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="lisianthus.png" alt="Lisianthus"></div>
+            <h3 class="item-title">Lisianthus</h3>
+            <span class="item-price">+ $4 / stem</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="hydrangeas.png" alt="Hydrangeas"></div>
+            <h3 class="item-title">Hydrangeas</h3>
+            <span class="item-price">+ $6 / stem</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="tulips.png" alt="Tulips"></div>
+            <h3 class="item-title">Tulips</h3>
+            <span class="item-price">+ $3 / stem</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 3: FILLERS -->
+      <div class="tab-pane" id="pane-3">
+        <header class="header-section">
+          <h1 class="main-title">Step 3: Choose Greenery and Fillers</h1>
+          <span class="subtitle">Multi-Select</span>
+        </header>
+
+        <div class="option-grid">
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="gypsophila.png" alt="Gypsophila"></div>
+            <h3 class="item-title">Gypsophila</h3>
+            <span class="item-price">+ $5.00</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="eucalyptus.png" alt="Eucalyptus"></div>
+            <h3 class="item-title">Eucalyptus</h3>
+            <span class="item-price">+ $7.00</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="lavender.png" alt="Lavender"></div>
+            <h3 class="item-title">Lavender</h3>
+            <span class="item-price">+ $6.00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 4: WRAPPING -->
+      <div class="tab-pane" id="pane-4">
+        <header class="header-section">
+          <h1 class="main-title">Step 4: Select Wrapping Paper</h1>
+          <span class="subtitle">Select 1 Option</span>
+        </header>
+
+        <div class="option-grid">
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="kraft.jpg" alt="Vintage Paper"></div>
+            <h3 class="item-title">Vintage Kraft</h3>
+            <span class="item-price">Included</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="matte.jpg" alt="Matte"></div>
+            <h3 class="item-title">Matte</h3>
+            <span class="item-price">+ $3.00</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="linen.jpg" alt="Linen"></div>
+            <h3 class="item-title">Linen</h3>
+            <span class="item-price">+ $5.00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 5: ADD-ONS -->
+      <div class="tab-pane" id="pane-5">
+        <header class="header-section">
+          <h1 class="main-title">Step 5: Choose Add-Ons</h1>
+          <span class="subtitle">Optional</span>
+        </header>
+
+        <div class="option-grid">
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="note.png" alt="Custom Note Card"></div>
+            <h3 class="item-title">Custom Note Card</h3>
+            <span class="item-price">+ $2.50</span>
+          </div>
+
+          <div class="item-card" tabindex="0">
+            <div class="image-circle"><img src="vase.png" alt="Glass Vase"></div>
+            <h3 class="item-title">Glass Vase</h3>
+            <span class="item-price">+ $12.00</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- TAB 2: STEP 6 (ORDER FORM & REVIEW) -->
+    <div class="main-tab-content" id="review-section" style="display: none;">
+      <div class="tab-pane" id="pane-6">
+        <header class="header-section header-center">
+          <h1 class="main-title">Step 6: Review and Complete Your Order</h1>
+          <span class="subtitle">Confirm details and enter delivery instructions</span>
+        </header>
+
+        <form action="mailto:sales@companyname.com" method="post" enctype="text/plain" class="order-form">
+
+          <fieldset class="form-section">
+            <legend><strong>1. Bouquet Configuration</strong></legend>
+
+            <div class="form-group">
+              <label class="group-label">Bouquet Size (Select 1):</label>
+              <div class="radio-group">
+                <label><input type="radio" name="Bouquet Size" value="Petite ($35)" checked> Petite (8-10 Stems • $35)</label>
+                <label><input type="radio" name="Bouquet Size" value="Signature ($65)"> Signature (16-18 Stems • $65)</label>
+                <label><input type="radio" name="Bouquet Size" value="Grand Luxe ($110)"> Grand Luxe (24-30 Stems • $110)</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="group-label">Main Flowers (Select all that apply):</label>
+              <div class="checkbox-grid">
+                <label><input type="checkbox" name="Flowers" value="Garden Roses (+$4/stem)"> Garden Roses (+$4/stem)</label>
+                <label><input type="checkbox" name="Flowers" value="Peonies (+$6/stem)"> Peonies (+$6/stem)</label>
+                <label><input type="checkbox" name="Flowers" value="Ranunculus (+$3/stem)"> Ranunculus (+$3/stem)</label>
+                <label><input type="checkbox" name="Flowers" value="Lisianthus (+$4/stem)"> Lisianthus (+$4/stem)</label>
+                <label><input type="checkbox" name="Flowers" value="Hydrangeas (+$6/stem)"> Hydrangeas (+$6/stem)</label>
+                <label><input type="checkbox" name="Flowers" value="Tulips (+$3/stem)"> Tulips (+$3/stem)</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="group-label">Greenery &amp; Fillers:</label>
+              <div class="checkbox-grid">
+                <label><input type="checkbox" name="Fillers" value="Gypsophila (+$5.00)"> Gypsophila (+$5.00)</label>
+                <label><input type="checkbox" name="Fillers" value="Eucalyptus (+$7.00)"> Eucalyptus (+$7.00)</label>
+                <label><input type="checkbox" name="Fillers" value="Lavender (+$6.00)"> Lavender (+$6.00)</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="group-label">Wrapping Paper Choice:</label>
+              <div class="radio-group">
+                <label><input type="radio" name="Wrapping" value="Vintage Kraft (Included)" checked> Vintage Kraft (Included)</label>
+                <label><input type="radio" name="Wrapping" value="Matte (+$3.00)"> Matte (+$3.00)</label>
+                <label><input type="radio" name="Wrapping" value="Linen (+$5.00)"> Linen (+$5.00)</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="group-label">Add-Ons:</label>
+              <div class="checkbox-grid">
+                <label><input type="checkbox" name="Add-Ons" value="Custom Note Card (+$2.50)"> Custom Note Card (+$2.50)</label>
+                <label><input type="checkbox" name="Add-Ons" value="Glass Vase (+$12.00)"> Glass Vase (+$12.00)</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend><strong>2. Customer &amp; Delivery Information</strong></legend>
+
+            <div class="form-group">
+              <label for="cust-name">Full Name *</label>
+              <input type="text" id="cust-name" name="Customer Name" required placeholder="Jane Doe">
+            </div>
+
+            <div class="form-group">
+              <label for="cust-email">Email Address *</label>
+              <input type="email" id="cust-email" name="Customer Email" required placeholder="jane@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="cust-phone">Phone Number *</label>
+              <input type="tel" id="cust-phone" name="Customer Phone" required placeholder="(555) 000-0000">
+            </div>
+
+            <div class="form-group">
+              <label for="delivery-address">Delivery Address *</label>
+              <input type="text" id="delivery-address" name="Delivery Address" required placeholder="123 Flower Lane, City, State, ZIP">
+            </div>
+
+            <div class="form-group">
+              <label for="delivery-date">Preferred Delivery Date</label>
+              <input type="date" id="delivery-date" name="Delivery Date">
+            </div>
+
+            <div class="form-group">
+              <label for="card-message">Custom Note Card Message (If selected above):</label>
+              <textarea id="card-message" name="Note Card Message" rows="3" placeholder="Enter your gift message here..."></textarea>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-checkout">Send Order to sopheriagarden@gmail.com</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        
+        <!-- Column 1: Newsletter -->
+        <div class="footer-col newsletter-col">
+            <h3 class="footer-heading">Sign Up For Emails And Future Special Offers!</h3>
+            <form action="#" method="post" class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required class="newsletter-input" />
+                <button type="submit" class="subscribe-btn">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Column 2: Links -->
+        <div class="footer-col">
+            <h4>Links</h4>
+            <a href="aboutus.html">Our Botanical Heritage</a>
+            <a href="careguide.html">4 Golden Rules of Stem Care</a>
+            <a href="customize.html">Create your perfect Bouquet</a>
+            <a href="collections.html">Browse Our Collections</a>
+            <a href="bestselling.html">Best Selling Products</a>
+        </div>
+
+        <!-- Column 3: Contact -->
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p class="address-text">
+                212B S Arlington Heights Rd<br>
+                Arlington Heights, IL<br>
+                60148
+            </p>
+            <p class="email-text"><a href="mailto:sopheriagarden@gmail.com">sopheriagarden@gmail.com</a></p>
+        </div>
+
+        <!-- Column 4: Hours -->
+        <div class="footer-col">
+            <h4>Hours</h4>
+            <p class="address-text">M-F 9:00AM - 6:00PM</p>
+            <p class="address-text">Sat 10:00AM - 4:00PM</p>
+            <p class="address-text">Sun Closed</p>
+        </div>
+
+        <!-- Column 5: Logo & Socials -->
+        <div class="footer-col brand-col">
+            <a href="index.html"><img src="logo.png" alt="Sopheria Garden" class="brand-link"/></a>
+            <img src="social-media.png" alt="Sopheria Garden Social Links" class="footer-logo" />
+        </div>
+
+    </div>
+</footer>
+
+<script>
+  function switchMainTab(event, targetId) {
+    event.preventDefault();
+    
+    // Hide all main tab contents
+    const contents = document.querySelectorAll('.main-tab-content');
+    contents.forEach(content => content.style.display = 'none');
+    
+    // Remove active class from links
+    const links = document.querySelectorAll('.step-link');
+    links.forEach(link => link.classList.remove('active'));
+    
+    // Show active target tab content and set active link
+    document.getElementById(targetId).style.display = 'block';
+    event.currentTarget.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
